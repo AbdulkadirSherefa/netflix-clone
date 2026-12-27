@@ -1,3 +1,9 @@
 node_modules/
 dist/
 .env
+
+# macOS files
+.DS_Store
+
+# Local backup archives
+*.zip
